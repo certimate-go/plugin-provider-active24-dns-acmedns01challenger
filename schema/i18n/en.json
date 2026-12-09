@@ -1,0 +1,7 @@
+{
+  "plugin.active24-dns.name": "Active24",
+  "plugin.active24-dns.description": "ACME DNS-01 via Active24.",
+  "plugin.active24-dns.access.apiKey": "API key",
+  "plugin.active24-dns.access.secret": "Secret",
+  "plugin.active24-dns.config.httpTimeout": "API request timeout in seconds"
+}

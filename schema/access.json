@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "active24-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.active24-dns.access.apiKey",
+        "secret": true,
+        "required": true
+      },
+      {
+        "name": "secret",
+        "valueType": "secret",
+        "labelKey": "plugin.active24-dns.access.secret",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}
